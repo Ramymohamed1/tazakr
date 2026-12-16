@@ -1,4 +1,4 @@
-# سَكينة · Sakina
+# تذكّر · Tadhakkur
 
 > أذكار الصباح والمساء بمصادرها، وورد قرآن يومي يفتكر الصفحة اللي وقفت عندها.
 > Morning and evening adhkar with their references, and a daily Quran portion that remembers where you stopped.
@@ -63,7 +63,7 @@ Any static server works; there is no build step and no dependencies.
 
 ## Deploying to GitHub Pages
 
-Push the repository, then in **Settings → Pages** choose **Deploy from a branch**, the branch you want and the `/ (root)` folder. There is nothing to compile. All paths are relative, so it works from a project subpath such as `https://<user>.github.io/sakina/`.
+Push the repository, then in **Settings → Pages** choose **Deploy from a branch**, the branch you want and the `/ (root)` folder. There is nothing to compile. All paths are relative, so it works from a project subpath such as `https://<user>.github.io/tadhakkur/`.
 
 ## بنية المشروع · Project layout
 
@@ -85,7 +85,7 @@ sw.js                   كاش أوفلاين
 
 ## إيه اللي مش بيعمله (بشكل مقصود) · What it deliberately does not do
 
-- **مفيش تنبيه والتطبيق مقفول.** المتصفح مش بيسمح لموقع إنه يصحّي الجهاز من غير سيرفر إشعارات. التنبيه الحالي بيظهر والتطبيق مفتوح أو مفتوح في اليوم ده، والطبقة كلها في `js/platform/notifier.js` عشان تتبدّل أو تتشال من غير ما نلمس باقي التطبيق.
+- **مفيش تنبيهات جوّه الموقع خالص.** المتصفح مش بيسمح لموقع إنه يصحّي الجهاز والتطبيق مقفول، والتنبيه اللي بيفوّت أيام أسوأ من مفيش تنبيه. اللي عايز يضيف تنبيه لاحقًا يلاقي المدخل كله في `js/platform/notifier.js` (الواجهة موجودة وفاضية، ومفيش أي ملف تاني بيتأثر).
 - **مفيش صوت ولا تفسير ولا ترجمة.** النصوص بس.
 - **طريقة حساب واحدة** للمواقيت: الهيئة المصرية العامة للمساحة (الفجر ١٩٫٥°، العشاء ١٧٫٥°، العصر على مذهب الشافعي).
 - **مفيش مزامنة بين الأجهزة**، لأن مفيش حسابات.
