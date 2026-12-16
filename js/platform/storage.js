@@ -2,7 +2,7 @@
  * Storage adapter. The only file that knows where state lives.
  * Swapping localStorage for a native store later means replacing this file only.
  */
-const KEY = 'tadhakkur.state.v1';
+const KEY = 'tazakr.state.v1';
 
 const defaults = () => ({
   v: 1,
