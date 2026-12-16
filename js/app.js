@@ -65,11 +65,34 @@ async function loadCities() {
 
 /* ------------------------------------------------------------------ views */
 
+function bindCitySearch() {
+  const input = document.getElementById('city-search');
+  if (!input) return;
+  input.addEventListener('input', (event) => {
+    cityQuery = event.target.value;
+    const caret = event.target.selectionStart ?? cityQuery.length;
+    app.innerHTML = viewCity();
+    bindCitySearch();
+    const again = document.getElementById('city-search');
+    if (!again) return;
+    again.focus();
+    try { again.setSelectionRange(caret, caret); } catch { /* not all inputs support it */ }
+  });
+}
+
+const normArabic = (text) => text
+  .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+  .replace(/[\u0623\u0625\u0622\u0671]/g, '\u0627')
+  .replace(/\u0649/g, '\u064a')
+  .replace(/\u0629/g, '\u0647')
+  .trim();
+
 function viewCity() {
   const list = cache.cities || [];
   const q = cityQuery.trim();
+  const nq = normArabic(q);
   const matches = q
-    ? list.filter((c) => c.n.includes(q) || c.e.toLowerCase().includes(q.toLowerCase()))
+    ? list.filter((c) => normArabic(c.n).includes(nq) || c.e.toLowerCase().includes(q.toLowerCase()))
     : [...list].sort((a, b) => (b.p || 0) - (a.p || 0)).slice(0, 60);
   const rows = matches.slice(0, 60).map((c, i) => `
     <button class="city-row" data-act="pick-city" data-lat="${c.lat}" data-lon="${c.lon}" data-name="${c.n}" data-e="${c.e}" data-tz="${c.t}">
@@ -377,17 +400,7 @@ async function render() {
   if (r === 'city') {
     await loadCities();
     app.innerHTML = viewCity();
-    const input = document.getElementById('city-search');
-    if (input) {
-      input.addEventListener('input', (e) => {
-        cityQuery = e.target.value;
-        const pos = e.target.selectionStart;
-        app.innerHTML = viewCity();
-        const again = document.getElementById('city-search');
-        again.focus();
-        again.setSelectionRange(pos, pos);
-      });
-    }
+    bindCitySearch();
   } else if (r === 'morning' || r === 'evening') {
     await loadAdhkar();
     app.innerHTML = viewAdhkar(r);
