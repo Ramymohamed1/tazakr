@@ -1,101 +1,117 @@
-# تذكّر · Tazakr
+# تذكّر
 
-> أذكار الصباح والمساء بمصادرها، وورد قرآن يومي يفتكر الصفحة اللي وقفت عندها.
-> Morning and evening adhkar with their references, and a daily Quran portion that remembers where you stopped.
+عملت الموقع ده لأن أذكار الصباح والمساء وورد القرآن حاجات محتاجها كل يوم، وكل اللي جرّبته كان يا إما مليان إعلانات، يا إما بيفتح صفحة ويب كل مرة، يا إما مش بيقول النص جاي منين. فده موقع صغير بيفتح على طول، بيشتغل من غير إنترنت، وكل ذكر فيه تحته مصدره.
 
-موقع ثابت، بدون سيرفر: بيفتح بدون إنترنت بعد أول زيارة، وينفع يتثبّت على الشاشة الرئيسية. مفيش حسابات، مفيش تحليلات، ومفيش أي بيانات بتطلع من جهازك.
+اسمه تذكّر، وهو موقع مش تطبيق متجر. تثبته على شاشة موبايلك ويفتح زي أي تطبيق.
 
-A static site with no server: it works offline after the first visit and can be installed to the home screen. No accounts, no analytics, and nothing leaves the device.
+## بيعمل إيه
 
----
+- **أذكار الصباح والمساء.** ٢٦ ذكر للصباح و٢٤ للمساء، وكل ذكر تحته اسم الكتاب ورقم الحديث.
+- **عدّاد لكل ذكر.** بتضغط مع كل مرة، والتقدّم بيتصفّر لوحده مع اليوم الجديد.
+- **ورد قرآن يومي.** ٦٠٤ صفحات بترقيم المصحف المدني، بيبدأ من الصفحة اللي وقفت عندها، ولو فوّت يوم مش بيعدّي عليك.
+- **مواقيت الصلاة.** محسوبة على جهازك للمدينة اللي تختارها بطريقة الهيئة المصرية العامة للمساحة، ووقت أذكار الصباح والمساء مبني عليها.
+- **بدون إنترنت.** بعد أول زيارة كل حاجة بتبقى على الجهاز: النصوص والخط والحساب.
 
-## إيه اللي بيعمله
+## المحتوى جاي منين
 
-- **أذكار الصباح والمساء** — ٢٦ ذكر للصباح و٢٤ للمساء، وكل ذكر تحته مصدره بالكتاب ورقم الحديث.
-- **عدّاد لكل ذكر** — بتضغط مع كل مرة، والتقدّم بيتصفّر لوحده مع يوم جديد.
-- **ورد قرآن يومي** — من ٦٠٤ صفحات بترقيم المصحف المدني، وبيبدأ من الصفحة اللي وقفت عندها، ولو فوّت يوم مش بيعدّي عليك.
-- **مواقيت الصلاة** — لأي مدينة تختارها، ووقت أذكار الصباح والمساء مبني عليها.
-- **أوفلاين** — كل حاجة محفوظة جوّه الموقع: النصوص والخط والمنطق.
+- **الأذكار:** من كتاب «حصن المسلم من أذكار الكتاب والسنة» لسعيد بن علي بن وهف القحطاني. النص منسوخ من الكتاب ومنسَّق في قاعدة بيانات [Morning-And-Evening-Adhkar-DB](https://github.com/Seen-Arabic/Morning-And-Evening-Adhkar-DB) (رخصة MIT)، ومقارَن ذكرًا بذكر مع فصل «أذكار الصباح والمساء» على [hisnmuslim.com](https://www.hisnmuslim.com).
+- **القرآن:** نص [تنزيل](https://tanzil.net) بالرسم العثماني، ٦٢٣٦ آية في ٦٠٤ صفحات، محفوظ جوّه الموقع من غير أي تعديل على الحروف. تنزيل بتتيح مواردها للاستخدام غير التجاري، بشرط عدم التعديل ونسبة النص.
+- **الخط:** Amiri (خالد حسني)، رخصة SIL Open Font License 1.1.
+- **أسماء المدن وإحداثياتها:** GeoNames، رخصة CC BY 4.0.
 
-## What it does
+مفيش نص واحد في الموقع مكتوب بالتخمين أو مولَّد. اللي مش متأكد من مصدره بيتشال بدل ما يتكتب.
 
-- **Morning and evening adhkar** — 26 morning and 24 evening remembrances, each with its own hadith reference.
-- **A counter per dhikr**, reset daily.
-- **A daily Quran portion** over the 604-page Madinah mushaf that resumes from the page you stopped on, and does not skip a page if you miss a day.
-- **Prayer times** for the city you choose; the adhkar reminders are derived from them.
-- **Offline**: text, fonts and logic all ship with the site.
-
----
-
-## المصادر والتراخيص · Sources and licences
-
-| المحتوى | المصدر | الترخيص |
-| --- | --- | --- |
-| الأذكار ومصادرها | **حصن المسلم من أذكار الكتاب والسنة** — سعيد بن علي بن وهف القحطاني، منقول من الكتاب ومنسَّق في [Morning-And-Evening-Adhkar-DB](https://github.com/Seen-Arabic/Morning-And-Evening-Adhkar-DB)، ومقارَن بفصل «أذكار الصباح والمساء» على [hisnmuslim.com](https://www.hisnmuslim.com) | بيانات المستودع: MIT. الكتاب نفسه عمل منشور لمؤلفه؛ الاستخدام هنا لعرض الأذكار بمصادرها مع نسبة النص لصاحبه |
-| نص القرآن الكريم | **مشروع تنزيل** (Tanzil)، الرسم العثماني، ٦٢٣٦ آية في ٦٠٤ صفحات بترقيم المصحف المدني | موارد تنزيل متاحة للاستخدام **غير التجاري**، والنص لا يُعدَّل — [tanzil.net/docs/faq](https://tanzil.net/docs/faq) |
-| الخط | **Amiri** (خالد حسني) | SIL Open Font License 1.1 — `fonts/OFL.txt` |
-| بيانات المدن | **GeoNames** (`cities15000`) | CC BY 4.0 |
-| الكود | هذا المستودع | MIT — `LICENSE` |
-
-تفاصيل كل مصدر وما تغيّر فيه: [`CREDITS.md`](CREDITS.md).
-
-**لمن يبني على المشروع:** نص القرآن لا يُعدَّل، ويُنسب إلى تنزيل؛ والاستخدام التجاري لنص تنزيل يحتاج مراجعة شروطهم أولًا. الأذكار تُنسب لصاحب الكتاب كما هي في `CREDITS.md`.
-
----
-
-## الخصوصية · Privacy
+## اللي مش بيعمله
 
 - مفيش حسابات ولا تسجيل دخول.
 - مفيش تحليلات ولا تتبّع ولا إعلانات.
-- مفيش أي طلب لسيرفر خارجي وقت الاستخدام: الصفحة بتقرا من الكاش المحلي.
-- المدينة اللي تختارها وعدّادات الأذكار وموضع الورد محفوظين في `localStorage` على جهازك، ومش بيتبعتوا لأي مكان.
+- مفيش تنبيهات جوّه الموقع. المتصفح مش بيسمح لموقع يصحّي الموبايل وهو مقفول، والتنبيه اللي بيفوّت أيام أسوأ من مفيش تنبيه.
+- مفيش أي طلب لسيرفر وقت الاستخدام. المدينة اللي تختارها وعدّادات الأذكار وموضع الورد محفوظين على جهازك، ومش بيتبعتوا لأي مكان.
 
-## Running locally
-
-The site uses ES modules and a service worker, so it needs to be served over HTTP (not opened as a `file://` path):
+## تشغيله محليًا
 
 ```bash
+git clone https://github.com/Ramymohamed1/tazakr.git
+cd tazakr
 python3 -m http.server 8000
-# then open http://localhost:8000
 ```
 
-Any static server works; there is no build step and no dependencies.
+بعدها افتح `http://localhost:8000`. لازم يتفتح من سيرفر مش من `file://`، لأن الموقع بيستخدم وحدات JavaScript وservice worker.
 
-## Deploying to GitHub Pages
+## النشر
 
-Push the repository, then in **Settings → Pages** choose **Deploy from a branch**, the branch you want and the `/ (root)` folder. There is nothing to compile. All paths are relative, so it works from a project subpath such as `https://<user>.github.io/tazakr/`.
+مفيش build ولا سيرفر. على GitHub Pages: Settings ← Pages ← Deploy from a branch ← البرانش اللي فيه الملفات ← `/ (root)`. كل المسارات نسبية، فالموقع بيشتغل من مسار فرعي زي `https://<user>.github.io/tazakr/` زي ما هو.
 
-## بنية المشروع · Project layout
+## لسه فيه حاجات ناقصة
 
+- مفيش صوت للأذكار.
+- مفيش تنبيه والتطبيق مقفول (شوف فوق).
+- المواقيت حساب فلكي، فممكن تفرق دقيقة أو دقيقتين عن تقويم مسجدك. الأفضل تتأكد منه في أول أسبوع.
+- قايمة المدن ١٦٣٦ مدينة. لو مدينتك مش موجودة اختار أقرب مدينة ليك، والمواقيت هتكون تقريبية.
+- مفيش بحث جوّه نص القرآن، ولا تفسير، ولا ترجمة.
+- على آيفون: لو الموقع مش مثبَّت على الشاشة، سفاري ممكن يمسح التخزين بعد حوالي أسبوع من عدم الاستخدام، وده بيمسح موضع الورد. لو مثبَّت على الشاشة بيبقى أحفظ.
+- طريقة حساب واحدة للمواقيت.
+
+## الترخيص والحقوق
+
+الكود: MIT، شوف [`LICENSE`](LICENSE). النصوص والخط والبيانات لكل واحد ترخيصه زي ما هو مذكور فوق، والتفاصيل الكاملة في [`CREDITS.md`](CREDITS.md).
+
+---
+
+# Tazakr
+
+I built this because I read the morning and evening adhkar and a portion of the Quran every day, and everything I tried was either full of ads, opened a web page each time, or never told me where the text came from. This is a small site that opens instantly, works without a connection, and shows the source under every dhikr.
+
+It is a website, not a store app. Add it to your home screen and it opens like one.
+
+## What it does
+
+- **Morning and evening adhkar.** 26 for the morning, 24 for the evening, each one with the book and hadith number it comes from.
+- **A counter per dhikr**, reset with the new day.
+- **A daily Quran portion.** 604 pages in Madinah mushaf order, starting from the page you stopped on, and it does not skip a page if you miss a day.
+- **Prayer times** computed on the device for the city you pick, using the Egyptian General Authority of Survey method, with the adhkar times derived from them.
+- **Offline.** After the first visit the text, the font and the calculation all live on your device.
+
+## Where the content comes from
+
+- **Adhkar:** Hisn al-Muslim by Sa'id bin Ali bin Wahf al-Qahtani. The text is taken from the book, structured in [Morning-And-Evening-Adhkar-DB](https://github.com/Seen-Arabic/Morning-And-Evening-Adhkar-DB) (MIT), and checked dhikr by dhikr against the morning and evening chapter on [hisnmuslim.com](https://www.hisnmuslim.com).
+- **Quran:** the [Tanzil](https://tanzil.net) Uthmani text, 6,236 ayahs over 604 pages, bundled unmodified. Tanzil offers its resources for non-commercial use, provided the text is not changed and the source is attributed.
+- **Font:** Amiri by Khaled Hosny, SIL Open Font License 1.1.
+- **City names and coordinates:** GeoNames, CC BY 4.0.
+
+Nothing in it is generated or written from memory. Anything I could not verify was left out rather than approximated.
+
+## What it deliberately does not do
+
+- No accounts, no sign-in.
+- No analytics, no tracking, no ads.
+- No reminders inside the site. A browser cannot wake a closed phone, and a reminder that silently misses days is worse than none.
+- No requests to any server while you use it. The city, the counters and your place in the Quran stay on your device.
+
+## Running it locally
+
+```bash
+git clone https://github.com/Ramymohamed1/tazakr.git
+cd tazakr
+python3 -m http.server 8000
 ```
-index.html              الصفحة الوحيدة
-css/app.css             التنسيق
-js/app.js               الواجهة والتوجيه (DOM فقط)
-js/core/prayer.js       حساب المواقيت (منطق نقي، بدون DOM)
-js/core/adhkar.js       منطق عدّادات الأذكار
-js/core/wird.js         منطق الورد وموضع الوقوف
-js/platform/storage.js  التخزين المحلي (الملف الوحيد اللي بيعرف فين البيانات)
-js/platform/notifier.js طبقة التنبيه (قابلة للاستبدال أو الإزالة)
-data/                   النصوص: الأذكار، المصحف، أسماء السور، المدن
-fonts/                  خط Amiri + رخصته
-sw.js                   كاش أوفلاين
-```
 
-`js/core/` مفيهوش أي اعتماد على المتصفح، فلو المشروع انتقل لتطبيق موبايل، المنطق ده ينتقل زي ما هو.
+Then open `http://localhost:8000`. It has to be served over HTTP, not opened as a `file://` path, because it uses JavaScript modules and a service worker.
 
-## إيه اللي مش بيعمله (بشكل مقصود) · What it deliberately does not do
+## Publishing
 
-- **مفيش تنبيهات جوّه الموقع خالص.** المتصفح مش بيسمح لموقع إنه يصحّي الجهاز والتطبيق مقفول، والتنبيه اللي بيفوّت أيام أسوأ من مفيش تنبيه. اللي عايز يضيف تنبيه لاحقًا يلاقي المدخل كله في `js/platform/notifier.js` (الواجهة موجودة وفاضية، ومفيش أي ملف تاني بيتأثر).
-- **مفيش صوت ولا تفسير ولا ترجمة.** النصوص بس.
-- **طريقة حساب واحدة** للمواقيت: الهيئة المصرية العامة للمساحة (الفجر ١٩٫٥°، العشاء ١٧٫٥°، العصر على مذهب الشافعي).
-- **مفيش مزامنة بين الأجهزة**، لأن مفيش حسابات.
-- **مفيش تطبيق متجر** — الموقع ده هو المنتج.
-- **مفيش نص مش متأكدين من مصدره.** اللي مش بيتأكد بيتشال، مش بيتكتب بالتخمين.
+There is no build step. On GitHub Pages: Settings, Pages, Deploy from a branch, pick the branch and `/ (root)`. Every path is relative, so it works from a project subpath such as `https://<user>.github.io/tazakr/`.
 
-## المساهمة · Contributing
+## Still rough
 
-أي تصحيح في نص ذكر لازم يرجّع لمصدره (الكتاب ورقم الحديث)، وأي تصحيح في نص القرآن لازم يطابق نسخة تنزيل. الاقتراحات على الكود والواجهة مرحّب بيها.
+- No audio for the adhkar.
+- No reminder when the site is closed (see above).
+- Prayer times are astronomical calculations, so they can differ by a minute or two from your mosque's timetable. Check against it in the first week.
+- The city list has 1,636 entries. If your town is not there, pick the nearest one and treat the times as approximate.
+- No search inside the Quran text, no tafsir, no translation.
+- On iPhone, if the site is not added to the home screen, Safari can clear its storage after about a week of not opening it, which loses your place in the Quran. Installed, it holds.
+- One calculation method only.
 
-## License
+## Licence
 
-الكود: MIT (see `LICENSE`). النصوص والخطوط والبيانات: كما هو مذكور في جدول المصادر أعلاه.
+Code: MIT, see [`LICENSE`](LICENSE). The texts, font and city data keep their own terms as listed above; full details in [`CREDITS.md`](CREDITS.md).
