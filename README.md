@@ -1,4 +1,4 @@
-# تذكّر · Tadhakkur
+# تذكّر · Tazakr
 
 > أذكار الصباح والمساء بمصادرها، وورد قرآن يومي يفتكر الصفحة اللي وقفت عندها.
 > Morning and evening adhkar with their references, and a daily Quran portion that remembers where you stopped.
@@ -63,7 +63,7 @@ Any static server works; there is no build step and no dependencies.
 
 ## Deploying to GitHub Pages
 
-Push the repository, then in **Settings → Pages** choose **Deploy from a branch**, the branch you want and the `/ (root)` folder. There is nothing to compile. All paths are relative, so it works from a project subpath such as `https://<user>.github.io/tadhakkur/`.
+Push the repository, then in **Settings → Pages** choose **Deploy from a branch**, the branch you want and the `/ (root)` folder. There is nothing to compile. All paths are relative, so it works from a project subpath such as `https://<user>.github.io/tazakr/`.
 
 ## بنية المشروع · Project layout
 
