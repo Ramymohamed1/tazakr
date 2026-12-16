@@ -1,5 +1,5 @@
-/* سَكينة — service worker: precache everything, serve offline first. */
-const CACHE = 'sakina-v1';
+/* تذكّر — service worker: precache everything, serve offline first. */
+const CACHE = 'tadhakkur-v1';
 const ASSETS = [
   './',
   './index.html',
