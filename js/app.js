@@ -539,6 +539,11 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) tick
   if (state.location) await loadCities();
   await render();
   if ('serviceWorker' in navigator) {
+    let hadController = Boolean(navigator.serviceWorker.controller);
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!hadController) { hadController = true; return; }
+      location.reload();
+    });
     try {
       await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' });
     } catch (error) {
