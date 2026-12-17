@@ -1,5 +1,5 @@
 /* تذكّر — service worker: precache everything, serve offline first. */
-const CACHE = 'tazakr-v2';
+const CACHE = 'tazakr-v3';
 const ASSETS = [
   './',
   './index.html',
