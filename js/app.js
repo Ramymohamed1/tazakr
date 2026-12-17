@@ -533,13 +533,14 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) tick
 
 /* ------------------------------------------------------------------- boot */
 (async function boot() {
+  document.documentElement.dataset.version = '2026-12-17';
   await notifier.init();
   await loadAdhkar();
   if (state.location) await loadCities();
   await render();
   if ('serviceWorker' in navigator) {
     try {
-      await navigator.serviceWorker.register('sw.js');
+      await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' });
     } catch (error) {
       console.warn('service worker registration failed', error);
     }
